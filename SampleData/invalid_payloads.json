@@ -1,0 +1,43 @@
+[
+  {
+    "id": "INV-001",
+    "description": "Missing text field",
+    "payload": {}
+  },
+  {
+    "id": "INV-002",
+    "description": "Null text",
+    "payload": {"text": null}
+  },
+  {
+    "id": "INV-003",
+    "description": "Wrong data type",
+    "payload": {"text": 12345}
+  },
+  {
+    "id": "INV-004",
+    "description": "Array instead of string",
+    "payload": {"text": ["a", "b"]}
+  },
+  {
+    "id": "INV-005",
+    "description": "Unexpected nested object",
+    "payload": {"text": {"value": "hello"}}
+  },
+  {
+    "id": "INV-006",
+    "description": "Invalid coordinates",
+    "payload": {"text": "Bandung", "latitude": 123.0, "longitude": 200.0}
+  },
+  {
+    "id": "INV-007",
+    "description": "Unsupported content type",
+    "content_type": "text/plain",
+    "raw_body": "hello"
+  },
+  {
+    "id": "INV-008",
+    "description": "Oversized marker; generator expands this during execution",
+    "payload": {"text": "[GENERATE_OVER_LIMIT]"}
+  }
+]

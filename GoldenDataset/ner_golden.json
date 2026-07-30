@@ -1,0 +1,96 @@
+{
+  "dataset_name": "ner_golden",
+  "dataset_version": "v1.0",
+  "offset_unit": "unicode_codepoint",
+  "records": [
+    {
+      "id": "NER-G-001",
+      "text": "Rina bekerja di Infokes Bandung.",
+      "slice": ["literal"],
+      "entities": [
+        {"text": "Rina", "type": "PERSON", "start": 0, "end": 4},
+        {"text": "Infokes", "type": "ORG", "start": 16, "end": 23},
+        {"text": "Bandung", "type": "LOCATION", "start": 24, "end": 31}
+      ]
+    },
+    {
+      "id": "NER-G-002",
+      "text": "PT Kereta Api Indonesia membuka layanan baru.",
+      "slice": ["multi_token"],
+      "entities": [
+        {"text": "PT Kereta Api Indonesia", "type": "ORG", "start": 0, "end": 23}
+      ]
+    },
+    {
+      "id": "NER-G-003",
+      "text": "Acara digelar di Jakrta Convention Center.",
+      "slice": ["typo"],
+      "entities": [
+        {"text": "Jakrta Convention Center", "type": "LOCATION", "start": 17, "end": 41, "normalized": "Jakarta Convention Center"}
+      ]
+    },
+    {
+      "id": "NER-G-004",
+      "text": "Startup Nusaraya Labs merilis produk ArunikaX.",
+      "slice": ["oov"],
+      "entities": [
+        {"text": "Nusaraya Labs", "type": "ORG", "start": 8, "end": 21},
+        {"text": "ArunikaX", "type": "PRODUCT", "start": 37, "end": 45}
+      ]
+    },
+    {
+      "id": "NER-G-005",
+      "text": "Tomorrow I meet Pak Dimas at Gedung Sate.",
+      "slice": ["code_mix"],
+      "entities": [
+        {"text": "Pak Dimas", "type": "PERSON", "start": 16, "end": 25},
+        {"text": "Gedung Sate", "type": "LOCATION", "start": 29, "end": 40}
+      ]
+    },
+    {
+      "id": "NER-G-006",
+      "text": "Budi menelepon Budi Santoso lalu bertemu Budi.",
+      "slice": ["repeated_entity"],
+      "entities": [
+        {"text": "Budi", "type": "PERSON", "start": 0, "end": 4},
+        {"text": "Budi Santoso", "type": "PERSON", "start": 15, "end": 27},
+        {"text": "Budi", "type": "PERSON", "start": 41, "end": 45}
+      ]
+    },
+    {
+      "id": "NER-G-007",
+      "text": "Hubungi 081234567890 atau ana@example.test.",
+      "slice": ["pii"],
+      "entities": [
+        {"text": "081234567890", "type": "PHONE", "start": 8, "end": 20},
+        {"text": "ana@example.test", "type": "EMAIL", "start": 26, "end": 42}
+      ]
+    },
+    {
+      "id": "NER-G-008",
+      "text": "Bayar Rp150.000 sebelum 30 Juli 2026.",
+      "slice": ["money_date"],
+      "entities": [
+        {"text": "Rp150.000", "type": "MONEY", "start": 6, "end": 15},
+        {"text": "30 Juli 2026", "type": "DATE", "start": 24, "end": 36}
+      ]
+    },
+    {
+      "id": "NER-G-009",
+      "text": "🎉 Rapat di Bali! #launch",
+      "slice": ["unicode"],
+      "entities": [
+        {"text": "Bali", "type": "LOCATION", "start": 11, "end": 15}
+      ]
+    },
+    {
+      "id": "NER-G-010",
+      "text": "Presiden bertemu delegasi ASEAN di Jakarta.",
+      "slice": ["title_and_org"],
+      "entities": [
+        {"text": "ASEAN", "type": "ORG", "start": 26, "end": 31},
+        {"text": "Jakarta", "type": "LOCATION", "start": 35, "end": 42}
+      ]
+    }
+  ]
+}

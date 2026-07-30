@@ -1,0 +1,21 @@
+id,text,expected_label,slice,language,review_status,dataset_version
+SENT-001,"Pelayanannya cepat dan sangat membantu.",positive,literal,id,approved,v1.0
+SENT-002,"Aplikasinya sering gagal dan bikin kesal.",negative,literal,id,approved,v1.0
+SENT-003,"Informasi rapat diumumkan pada pukul sembilan.",neutral,neutral,id,approved,v1.0
+SENT-004,"Wah mantap, baru lima kali error sudah bisa masuk.",negative,sarcasm,id,approved,v1.0
+SENT-005,"Hebat sekali, pesanan saya datang setelah acaranya selesai.",negative,sarcasm,id,approved,v1.0
+SENT-006,"Pelayananna teh gercep pisan, resep euy.",positive,dialect_sunda,id-su,approved,v1.0
+SENT-007,"Layanane suwe tenan, gawe kesel.",negative,dialect_javanese,id-jv,approved,v1.0
+SENT-008,"Overall produknya oke, but support-nya really disappointing.",negative,code_mix,id-en,approved,v1.0
+SENT-009,"The dashboard is clean dan gampang dipakai.",positive,code_mix,id-en,approved,v1.0
+SENT-010,"Tidak buruk, malah cukup membantu.",positive,negation,id,approved,v1.0
+SENT-011,"Saya tidak suka ketika aplikasi tidak menyimpan perubahan.",negative,double_negation,id,approved,v1.0
+SENT-012,"Saya tidak bilang pelayanannya tidak bagus.",positive,double_negation,id,approved,v1.0
+SENT-013,"Produk tersebut diluncurkan pada bulan Juli dan tersedia di tiga kota.",neutral,long_neutral,id,approved,v1.0
+SENT-014,"Harga naik 2 persen dibandingkan bulan lalu berdasarkan laporan resmi.",neutral,neutral_fact,id,approved,v1.0
+SENT-015,"Cek https://example.test 😐😐 #update @akun !!!",neutral,noise,id,approved,v1.0
+SENT-016,"Makasih ya min, gercep banget 🔥",positive,slang_emoji,id,approved,v1.0
+SENT-017,"Yah gitu deh, meh.",neutral,short_ambiguous,id,approved,v1.0
+SENT-018,"Bukan tidak mungkin layanan ini akan membaik.",neutral,ambiguous_negation,id,approved,v1.0
+SENT-019,"Kecewa, fitur yang dijanjikan belum tersedia.",negative,literal,id,approved,v1.0
+SENT-020,"Saya puas karena masalahnya selesai dalam satu kali percobaan.",positive,literal,id,approved,v1.0

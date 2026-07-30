@@ -1,0 +1,18 @@
+{
+  "name": "ai-qa-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright skeleton for SNA dashboard and Chat/RAG UI.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.0",
+    "@types/node": "^26.1.2",
+    "dotenv": "^17.4.2",
+    "typescript": "^7.0.2"
+  }
+}
